@@ -1,0 +1,10 @@
+For this project, we'll use:
+- Next.js: Application framework.
+- TypeScript: Application logic.
+- React: Components and interactive interfaces.
+- CSS/Tailwind: Styling and responsive design.
+
+File	Purpose
+page.tsx	Your calculator's main page
+layout.tsx	Overall application layout
+globals.css	Global CSS styling

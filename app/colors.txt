@@ -1,0 +1,53 @@
+
+// SEND SCREENSHOTS TO GPT AND UPDATE COLORS!!!!!!!!! //
+
+PROJECT: DISTRACTION COST CALCULATOR
+BRAND: RECLAIM
+
+DESIGN DIRECTION:
+Dark, modern, analytical, purple-led.
+Consistent with the RECLAIM product ecosystem.
+
+CORE BRAND COLOURS:
+Deep Navy       #030F1A
+Deep Plum       #35145E
+Royal Purple    #5521A8
+Brand Purple    #7C3AED
+Electric Violet #8B5CF6
+Soft Violet     #A78BFA
+Lavender        #C4B5FD
+
+NEUTRALS:
+Surface Navy   #0B1B2A
+Elevated Navy  #122638
+Border Blue    #23394B
+Off White      #F4F7FA
+Muted Grey     #A7B6C5
+
+SUPPORTING ACCENTS:
+Cost Amber     #F0B45A
+Focus Teal     #35C6B2
+Success Green  #4ADE80
+
+COLOUR HIERARCHY:
+1. Navy: Primary backgrounds.
+2. Purple: Primary brand identity.
+3. Violet/Lavender: Highlights and interaction states.
+4. Amber: Distraction costs and lost opportunities.
+5. Teal: Limited supporting accent.
+6. Green: Successful outcomes.
+
+TYPOGRAPHY:
+Headings: Bricolage Grotesque
+Body: Inter
+
+DESIGN PRINCIPLES:
+- Maintain consistent brand colours across RECLAIM products.
+- Purple should be the dominant interactive accent.
+- Avoid excessive gradients.
+- Maintain strong text contrast.
+- Use amber selectively for cost-related information.
+- Prioritise clarity, hierarchy and responsive design.
+
+
+// SEND SCREENSHOTS TO GPT AND UPDATE COLORS!!!!!!!!! //
