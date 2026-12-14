@@ -11,29 +11,23 @@ export default function Home() {
   const weeklyLoss = hours * days;
   const monthlyLoss = weeklyLoss * 4.33;
   const yearlyLoss = weeklyLoss * 52;
-  const yearlyMoneyLoss = yearlyLoss * hourlyValue;
+  const annualValue = yearlyLoss * hourlyValue;
 
   return (
     <main className="min-h-screen bg-[#030F1A] text-[#F4F7FA]">
       {/* NAVIGATION */}
       <header className="mx-auto max-w-7xl px-6">
         <nav className="flex items-center justify-between border-b border-white/10 py-6">
-          <a
-            href="#"
-            className="text-2xl font-black tracking-tight"
-          >
+          <a href="#" className="text-2xl font-black tracking-tight">
             RECLAIM<span className="text-[#A16AE8]">.</span>
           </a>
 
           <div className="hidden items-center gap-10 text-sm text-[#A7B6C5] md:flex">
-            <a href="#" className="text-white">
-              Home
-            </a>
-            <a href="#about" className="transition hover:text-white">
-              About
-            </a>
-            <a href="#calculator" className="transition hover:text-white">
-              Calculator
+            <a href="#" className="text-white">Home</a>
+            <a href="#about" className="transition hover:text-white">About</a>
+            <a href="#calculator" className="transition hover:text-white">Calculator</a>
+            <a href="#how-it-works" className="button button-outline">
+              How It Works
             </a>
           </div>
 
@@ -69,7 +63,7 @@ export default function Home() {
             away each week — and what you could do with it instead.
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-5">
+          <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
               href="#calculator"
               className="rounded-xl bg-[#7040A5] px-7 py-4 font-semibold transition hover:bg-[#8B5CF6]"
@@ -78,27 +72,30 @@ export default function Home() {
               <span className="ml-3">→</span>
             </a>
 
-            <span className="text-sm text-[#718397]">
-              Free · No sign-up required
-            </span>
+            <a
+              href="#how-it-works"
+              className="rounded-xl border border-purple-400/40 px-7 py-4 font-semibold text-purple-200 transition hover:border-purple-300 hover:bg-purple-500/10"
+            >
+              How It Works ↓
+            </a>
           </div>
+
+          <p className="mt-5 text-sm text-[#718397]">
+            Free · No sign-up required
+          </p>
         </div>
 
         {/* VISUAL */}
         <div className="relative flex min-h-[380px] items-center justify-center">
           <div className="absolute h-80 w-80 rounded-full border border-purple-400/20" />
-          <div className="absolute h-64 w-64 rounded-full border border-purple-400/20 rotate-45" />
-          <div className="absolute h-72 w-72 rounded-full border border-purple-400/10 -rotate-12" />
+          <div className="absolute h-64 w-64 rotate-45 rounded-full border border-purple-400/20" />
+          <div className="absolute h-72 w-72 -rotate-12 rounded-full border border-purple-400/10" />
 
           <div className="relative flex h-56 w-56 flex-col items-center justify-center rounded-[42%] border border-purple-300/30 bg-gradient-to-br from-[#9B68D2] via-[#552D83] to-[#241239] shadow-[0_0_100px_rgba(124,58,237,0.25)]">
             <span className="text-xs tracking-[0.25em] text-purple-100">
               LOST TIME
             </span>
-
-            <span className="mt-3 text-6xl font-black">
-              <span className="text-white">?</span>
-            </span>
-
+            <span className="mt-3 text-6xl font-black text-white">?</span>
             <span className="mt-3 text-sm text-purple-100">
               Opportunity cost
             </span>
@@ -107,13 +104,101 @@ export default function Home() {
           <div className="absolute left-0 top-10 rounded-full border border-white/10 bg-[#0B1B2A] px-5 py-3 text-xs tracking-widest text-purple-200">
             ATTENTION
           </div>
-
-          <div className="absolute bottom-8 right-0 rounded-full border border-white/10 bg-[#0B1B2A] px-5 py-3 text-xs tracking-widest text-purple-200">
+          <div className="absolute right-0 bottom-8 rounded-full border border-white/10 bg-[#0B1B2A] px-5 py-3 text-xs tracking-widest text-purple-200">
             OPPORTUNITY
           </div>
-
           <div className="absolute bottom-0 left-12 rounded-full border border-white/10 bg-[#0B1B2A] px-5 py-3 text-xs tracking-widest text-purple-200">
             TIME
+          </div>
+        </div>
+      </section>
+
+      {/* HOW IT WORKS */}
+      <section
+        id="how-it-works"
+        className="scroll-mt-8 border-y border-white/10 bg-[#0B1B2A] px-6 py-24"
+      >
+        <div className="mx-auto max-w-5xl">
+          <div className="mb-12 max-w-3xl">
+            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-[#A16AE8]">
+              UNDERSTAND YOUR RESULTS
+            </p>
+
+            <h2 className="text-3xl font-bold md:text-5xl">
+              How the Distraction Cost Calculator works
+            </h2>
+
+            <p className="mt-5 leading-8 text-[#A7B6C5]">
+              The calculator estimates how much productive time
+              you lose to everyday distractions and what that time
+              could be worth if redirected towards meaningful work.
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            <div className="rounded-2xl border border-white/10 bg-[#102536] p-7">
+              <span className="text-sm font-bold text-[#A16AE8]">01</span>
+              <h3 className="mt-4 text-xl font-bold">
+                Enter your estimates
+              </h3>
+              <p className="mt-3 leading-7 text-[#A7B6C5]">
+                Tell us how much time you lose to distractions each
+                day and how many days per week it happens.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-white/10 bg-[#102536] p-7">
+              <span className="text-sm font-bold text-[#A16AE8]">02</span>
+              <h3 className="mt-4 text-xl font-bold">
+                Set your hourly value
+              </h3>
+              <p className="mt-3 leading-7 text-[#A7B6C5]">
+                Enter what you estimate one productive hour is
+                worth to you in USD. This could be based on your
+                work, skills, freelance rate or personal earning goals.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-white/10 bg-[#102536] p-7">
+              <span className="text-sm font-bold text-[#A16AE8]">03</span>
+              <h3 className="mt-4 text-xl font-bold">
+                See your results
+              </h3>
+              <p className="mt-3 leading-7 text-[#A7B6C5]">
+                We'll estimate your weekly, monthly and yearly
+                time loss, alongside the potential financial value
+                of those hours.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 rounded-2xl border border-purple-400/20 bg-gradient-to-br from-[#241239] to-[#102536] p-8 md:p-10">
+            <h3 className="text-2xl font-bold">
+              What does the result actually mean?
+            </h3>
+
+            <p className="mt-4 leading-8 text-[#C5B8D5]">
+              Your financial figure is an estimate of opportunity
+              cost, not money you've literally lost or a guaranteed
+              amount you could earn. It represents the potential
+              value of time that could have been spent learning,
+              working, building skills or pursuing opportunities.
+            </p>
+
+            <p className="mt-6 font-semibold text-white">
+              The takeaway: Your time has value. Understanding
+              what distraction costs you is the first step towards
+              taking it back.
+            </p>
+          </div>
+
+          <div className="mt-10 text-center">
+            <a
+              href="#calculator"
+              className="inline-flex rounded-xl bg-[#7040A5] px-7 py-4 font-semibold transition hover:bg-[#8B5CF6]"
+            >
+              Calculate My Distraction Cost →
+            </a>
           </div>
         </div>
       </section>
@@ -121,7 +206,7 @@ export default function Home() {
       {/* CALCULATOR */}
       <section
         id="calculator"
-        className="border-y border-white/10 bg-[#071522] px-6 py-24"
+        className="scroll-mt-8 border-y border-white/10 bg-[#071522] px-6 py-24"
       >
         <div className="mx-auto max-w-5xl">
           <div className="mb-14 text-center">
@@ -213,7 +298,7 @@ export default function Home() {
                   onChange={(e) =>
                     setHourlyValue(Math.max(0, Number(e.target.value)))
                   }
-                  placeholder="e.g. 2000"
+                  placeholder="e.g. 20"
                   className="w-full rounded-xl border border-white/10 bg-[#122638] px-5 py-4 text-white outline-none transition placeholder:text-[#718397] focus:border-purple-400"
                 />
 
@@ -241,18 +326,14 @@ export default function Home() {
               <div className="my-8 h-px bg-white/10" />
 
               <div className="flex justify-between py-2">
-                <span className="text-sm text-[#A7B6C5]">
-                  Monthly
-                </span>
+                <span className="text-sm text-[#A7B6C5]">Monthly</span>
                 <span className="font-semibold">
                   {monthlyLoss.toFixed(1)} hours
                 </span>
               </div>
 
               <div className="flex justify-between py-2">
-                <span className="text-sm text-[#A7B6C5]">
-                  Yearly
-                </span>
+                <span className="text-sm text-[#A7B6C5]">Yearly</span>
                 <span className="font-semibold">
                   {yearlyLoss} hours
                 </span>
@@ -264,7 +345,9 @@ export default function Home() {
                     Illustrative annual opportunity value
                   </p>
                   <p className="mt-2 text-2xl font-bold text-amber-300">
-                    ${annualValue.toLocaleString("en-US")}
+                    ${annualValue.toLocaleString("en-US", {
+                      maximumFractionDigits: 2,
+                    })}
                   </p>
                 </div>
               )}
@@ -275,6 +358,19 @@ export default function Home() {
               </p>
             </div>
           </div>
+
+          {/* CALCULATION BREAKDOWN */}
+          <details className="mt-8 rounded-2xl border border-white/10 bg-[#0B1B2A] p-6">
+            <summary className="cursor-pointer font-semibold text-purple-200">
+              How we calculate your results
+            </summary>
+            <div className="mt-5 space-y-3 text-sm leading-7 text-[#A7B6C5]">
+              <p>Weekly time lost = Daily distraction hours × days per week.</p>
+              <p>Monthly time lost = Weekly hours × 4.33.</p>
+              <p>Yearly time lost = Weekly hours × 52.</p>
+              <p>Estimated annual opportunity value = Yearly hours × hourly value.</p>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -299,13 +395,11 @@ export default function Home() {
               Distraction isn't always obvious. A few minutes here,
               an unfinished task there, another hour scrolling.
             </p>
-
             <p>
               Over time, those small interruptions can consume
               hours that could have gone toward learning,
               building, working or resting intentionally.
             </p>
-
             <p className="text-white">
               Awareness is the first step toward reclaiming them.
             </p>
@@ -346,8 +440,7 @@ export default function Home() {
             </span>{" "}
             Reclaim your attention. Reclaim your time.
           </p>
-
-         <p>© 2026 RECLAIM. All rights reserved.</p>
+          <p>© 2026 RECLAIM. All rights reserved.</p>
         </div>
       </footer>
     </main>
