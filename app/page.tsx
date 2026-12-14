@@ -347,7 +347,7 @@ export default function Home() {
             Reclaim your attention. Reclaim your time.
           </p>
 
-          <p>© {new Date().getFullYear()} RECLAIM. All rights reserved.</p>
+         <p>© 2026 RECLAIM. All rights reserved.</p>
         </div>
       </footer>
     </main>
