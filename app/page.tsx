@@ -224,9 +224,13 @@ export default function Home() {
             </p>
           </div>
 
-          <div>
-          <p className="mx-auto mt-5 max-w-2xl text-[#A7B6C5]>**Move the slider left or right** to estimate how many hours you spend distracted each day. Then select the number of days. This happens in a typical week. Adjust both until the numbers reflect your usual habits.</p>
-          </div>
+         <div>
+  <p className="mx-auto mt-5 max-w-2xl text-[#A7B6C5]">
+    <strong>Move the slider left or right</strong> to estimate how many hours
+    you spend distracted each day. Then select how many days per week this
+    happens. Adjust both until the numbers reflect your usual habits.
+  </p>
+</div>
 
           <div className="grid gap-8 rounded-3xl border border-white/10 bg-[#0B1B2A] p-8 md:grid-cols-2 md:p-12">
             <div className="space-y-10">
