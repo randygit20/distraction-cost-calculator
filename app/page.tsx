@@ -199,7 +199,7 @@ export default function Home() {
                   htmlFor="hourlyValue"
                   className="mb-3 block font-medium"
                 >
-                  Estimated value of one productive hour (₦)
+                  Estimated value of one productive hour ($)
                   <span className="ml-2 text-xs text-[#718397]">
                     Optional
                   </span>
@@ -264,7 +264,7 @@ export default function Home() {
                     Illustrative annual opportunity value
                   </p>
                   <p className="mt-2 text-2xl font-bold text-amber-300">
-                    ₦{yearlyMoneyLoss.toLocaleString("en-NG")}
+                    ${annualValue.toLocaleString("en-US")}
                   </p>
                 </div>
               )}
